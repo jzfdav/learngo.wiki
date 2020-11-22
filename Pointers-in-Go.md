@@ -15,8 +15,8 @@ func main() {
 	fmt.Println(*pfn) // with * 
 }
 
-func changeName(name *string) {
-	*name = *name + " Miriam"
+func changeName(name *string) { // without *
+	*name = *name + " Miriam" // with *
 }
 
 ```
