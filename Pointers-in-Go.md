@@ -1,10 +1,22 @@
 ```go
-
 package main
 
-import "fmt"
+import (
+	"fmt"
+)
 
 func main() {
-     fmt.Println("ok")
+	var firstName = "Ansu"
+
+	var pfn *string = &firstName // without *
+	changeName(pfn) // without * 
+
+	fmt.Println("Final output:", firstName)
+	fmt.Println(*pfn) // with * 
 }
+
+func changeName(name *string) {
+	*name = *name + " Miriam"
+}
+
 ```
